@@ -45,6 +45,6 @@ for buah,harga in data_hargabuah.items():
     print(f"Harga {buah}\t: {harga}")
 print("\nc. Menghitung total belanja")
 totalbelanja = 0
-for nominal in data_hargabuah.items():
+for buah,harga in data_hargabuah.items():
     totalbelanja += harga
 print(f"Total belanja\t: Rp{totalbelanja}\n")
