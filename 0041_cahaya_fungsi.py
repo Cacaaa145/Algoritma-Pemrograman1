@@ -23,13 +23,13 @@ import math
 def luas_Lingkaran(jari_jari):
     hasil = math.pi * (jari_jari**2)
     return hasil
-j = int(input("Masukkan jari_jari nya : ")) 
+j = float(input("Masukkan jari_jari nya : ")) 
 luas_lingkar = luas_Lingkaran(j)
 print(f"Luas dari lingkaran tersebut adalah {luas_lingkar}\n")
 print("Volume Bola")
 def volume_Bola(jari_jari):
     hasil = 4/3 * math.pi * (jari_jari**3)
     return hasil
-j = int(input("Masukkan jari_jari nya : ")) 
+j = float(input("Masukkan jari_jari nya : ")) 
 volume_bola = volume_Bola(j)
 print(f"Volume bola tersebut adalah {volume_bola}\n")
